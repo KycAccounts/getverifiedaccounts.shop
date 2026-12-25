@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="TIER GUIDE">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#062e22"/><stop offset="1" stop-color="#0a7a5c"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#ffffff" opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <polygon points="1010.0,195.0 1113.9,255.0 1113.9,375.0 1010.0,435.0 906.1,375.0 906.1,255.0" fill="none" stroke="{E3}" stroke-width="13" stroke-linejoin="round"/><path d="M959.6 317.4 l36.0 36.0 l66.0 -74.4" fill="none" stroke="#ffffff" stroke-width="18.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="180" font-family="Verdana, sans-serif" font-size="26" font-weight="bold" fill="#34d399" letter-spacing="5">TIER GUIDE</text>
+  <text x="80" y="300" font-family="Verdana, sans-serif" font-size="58" font-weight="bold" fill="#ffffff">KYC Tiers Explained:</text><text x="80" y="374" font-family="Verdana, sans-serif" font-size="58" font-weight="bold" fill="#ffffff">Level 1, Level 2</text><text x="80" y="448" font-family="Verdana, sans-serif" font-size="58" font-weight="bold" fill="#ffffff">and Full KYC</text>
+  <text x="80" y="540" font-family="Verdana, sans-serif" font-size="22" fill="#ffffff" opacity="0.85" letter-spacing="3">GETVERIFIEDACCOUNTS.SHOP</text>
+</svg>
